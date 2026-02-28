@@ -1,0 +1,8 @@
+info: started
+info: ready
+debug: something
+ERROR: connection failed
+info: recovering
+warn: slow
+error: timeout
+info: done
